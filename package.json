@@ -1,0 +1,36 @@
+{
+  "name": "dsh-computer-use",
+  "version": "1.0.0",
+  "description": "DSH 电脑操作技能（Windows）：17 个桌面工具 —— 看屏幕/按名字点/鼠标键盘/窗口/开程序/网页/音量/锁屏/找文件。仅电脑操作，不含人格记忆。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "computer-use",
+    "desktop",
+    "windows",
+    "gui-automation"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "desktop.ps1",
+    "lib/",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
