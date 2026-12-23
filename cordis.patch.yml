@@ -1,0 +1,10 @@
+# dsh-computer-use —— DSH bundle patch（插件自带挂载声明）
+#
+# 装好之后，profile 的 `dsh.profile.bundles` 里列出 `dsh-computer-use` 即生效。
+# id 必须等于 index.js 里的 export const name（computer-use）。
+
+- insert:
+    - id: computer-use
+      name: dsh-computer-use
+      config:
+        enabled: true
